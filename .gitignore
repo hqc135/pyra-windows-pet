@@ -1,0 +1,7 @@
+*.exe
+*.pdb
+/qa/
+/trick/
+/check-*.png
+Thumbs.db
+.DS_Store
