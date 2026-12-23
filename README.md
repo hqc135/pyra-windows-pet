@@ -1,5 +1,7 @@
 # 焰 · Pyra HD for Windows
 
+[Codex 桌宠版 ↗](https://github.com/hqc135/pyra-codex-pet) · 在 Codex 中使用焰的动态桌宠。
+
 《异度神剑 2》焰的非官方 Windows 高清桌宠。她会跟着光标转头，挥手时眨眼，闲下来还会在指尖弹火。程序离线运行，动画素材已内置。
 
 **[下载 PyraHD.exe](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD.exe)** · [高清动作预览](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD-Motion.mp4) · [版本与校验值](https://github.com/hqc135/pyra-windows-pet/releases/latest)
