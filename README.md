@@ -4,7 +4,7 @@
 
 《异度神剑 2》焰的非官方 Windows 高清桌宠。她会跟着光标转头，挥手时眨眼，闲下来还会在指尖弹火。程序离线运行，动画素材已内置。
 
-**[下载 PyraHD.exe](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD.exe)** · [高清动作预览](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD-Motion.mp4) · [源码包](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD-Source.zip) · [SHA-256](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/SHA256SUMS) · [发布页](https://github.com/hqc135/pyra-windows-pet/releases/latest)
+**[下载 PyraHD.exe](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD.exe)** · [高清动作预览](https://github.com/hqc135/pyra-windows-pet/releases/latest/download/PyraHD-Motion.mp4) · [源码包](https://github.com/hqc135/pyra-windows-pet/releases/download/v1.4.0/PyraHD-Source.zip?rev=d3346a2) · [SHA-256](https://github.com/hqc135/pyra-windows-pet/releases/download/v1.4.0/SHA256SUMS?rev=d3346a2) · [发布页](https://github.com/hqc135/pyra-windows-pet/releases/latest)
 
 ![招手、跳跃、向右跑和向左跑](preview/windows-motion.gif)
 
