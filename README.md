@@ -39,4 +39,4 @@ $csc = "$env:windir\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
 
 ## 来源与许可
 
-本仓库从 [Pyra v1.4.0 的 Windows 目录](https://github.com/hqc135/pyra-codex-pet/tree/v1.4.0/windows) 独立发布。代码和文档采用 [MIT 许可](LICENSE)。角色、插画、图标与动画素材不在 MIT 授权范围内。本项目为 AI 辅助创作的非官方同人作品，相关权利归各自权利人所有。
+本仓库从 [原仓库提交 6d6d3e5 的 Windows 目录](https://github.com/hqc135/pyra-codex-pet/tree/6d6d3e5706301366bbc0ca52e5fa9632e8023a7e/windows) 独立发布。代码和文档采用 [MIT 许可](LICENSE)。角色、插画、图标与动画素材不在 MIT 授权范围内。本项目为 AI 辅助创作的非官方同人作品，相关权利归各自权利人所有。
